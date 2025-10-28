@@ -1,0 +1,20 @@
+[
+  {
+    "matricula": 123.0,
+    "nombre": "Daniel",
+    "apellido": "Soria",
+    "especialidad": "Dermatologia",
+    "email": "eldani25@gmail.com",
+    "telefono": 3814467895.0,
+    "MatriculaYNombre": "Dr/a. Daniel Soria - Mat: 123 - Dermatologia"
+  },
+  {
+    "matricula": 124.0,
+    "nombre": "Joaquin",
+    "apellido": "Rodriguez",
+    "especialidad": "Reumatologia",
+    "email": "joaco@gmail.com",
+    "telefono": 3816584382.0,
+    "MatriculaYNombre": "Dr/a. Joaquin Rodriguez - Mat: 124 - Reumatologia"
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "dni": 38249766.0,
+    "nombre": "Federico",
+    "apellido": "Fernandez",
+    "edad": 30.0,
+    "telefono": 3814455582.0,
+    "email": "fede@24.com",
+    "Ficha": {
+      "Consultas": [
+        {
+          "Id": 0,
+          "Fecha": "2025-10-23T18:02:28.3212116-03:00",
+          "Medico": "Joaquin",
+          "Diagnostico": "pero",
+          "Prescripcion": "pato",
+          "Observaciones": "parotro",
+          "FechaResumen": "23/10/2025 18:02"
+        },
+        {
+          "Id": 0,
+          "Fecha": "2025-10-23T18:07:27.6147566-03:00",
+          "Medico": "Joaquin",
+          "Diagnostico": "perro",
+          "Prescripcion": "",
+          "Observaciones": "",
+          "FechaResumen": "23/10/2025 18:07"
+        }
+      ]
+    },
+    "NombreCompleto": "Fernandez, Federico (DNI: 38249766)"
+  },
+  {
+    "dni": 39730307.0,
+    "nombre": "Jimena",
+    "apellido": "Robles",
+    "edad": 29.0,
+    "telefono": 3816789786.0,
+    "email": "jime12@gmail.com",
+    "Ficha": {
+      "Consultas": []
+    },
+    "NombreCompleto": "Robles, Jimena (DNI: 39730307)"
+  },
+  {
+    "dni": 38249767.0,
+    "nombre": "Norberto",
+    "apellido": "Juarez",
+    "edad": 40.0,
+    "telefono": 3814567896.0,
+    "email": "Norber65@gmail.com",
+    "Ficha": {
+      "Consultas": []
+    },
+    "NombreCompleto": "Juarez, Norberto (DNI: 38249767)"
+  }
+]

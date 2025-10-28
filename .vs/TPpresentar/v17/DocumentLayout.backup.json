@@ -1,0 +1,223 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Fede\\Desktop\\copiadeltrabajo\\uuultimo\\TPpresentar\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7E785B01-2897-49C4-85D9-4C9913ACBE2F}|TPpresentar.csproj|c:\\users\\fede\\desktop\\copiadeltrabajo\\uuultimo\\tppresentar\\cargar_paciente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E785B01-2897-49C4-85D9-4C9913ACBE2F}|TPpresentar.csproj|solutionrelative:cargar_paciente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E785B01-2897-49C4-85D9-4C9913ACBE2F}|TPpresentar.csproj|c:\\users\\fede\\desktop\\copiadeltrabajo\\uuultimo\\tppresentar\\cargar_paciente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7E785B01-2897-49C4-85D9-4C9913ACBE2F}|TPpresentar.csproj|solutionrelative:cargar_paciente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E785B01-2897-49C4-85D9-4C9913ACBE2F}|TPpresentar.csproj|C:\\Users\\Fede\\Desktop\\copiadeltrabajo\\uuultimo\\TPpresentar\\turnos_pacientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7E785B01-2897-49C4-85D9-4C9913ACBE2F}|TPpresentar.csproj|solutionrelative:turnos_pacientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E785B01-2897-49C4-85D9-4C9913ACBE2F}|TPpresentar.csproj|c:\\users\\fede\\desktop\\copiadeltrabajo\\uuultimo\\tppresentar\\turnos_pacientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E785B01-2897-49C4-85D9-4C9913ACBE2F}|TPpresentar.csproj|solutionrelative:turnos_pacientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E785B01-2897-49C4-85D9-4C9913ACBE2F}|TPpresentar.csproj|c:\\users\\fede\\desktop\\copiadeltrabajo\\uuultimo\\tppresentar\\solicitudregistroform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7E785B01-2897-49C4-85D9-4C9913ACBE2F}|TPpresentar.csproj|solutionrelative:solicitudregistroform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E785B01-2897-49C4-85D9-4C9913ACBE2F}|TPpresentar.csproj|c:\\users\\fede\\desktop\\copiadeltrabajo\\uuultimo\\tppresentar\\fichamedicaform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7E785B01-2897-49C4-85D9-4C9913ACBE2F}|TPpresentar.csproj|solutionrelative:fichamedicaform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E785B01-2897-49C4-85D9-4C9913ACBE2F}|TPpresentar.csproj|c:\\users\\fede\\desktop\\copiadeltrabajo\\uuultimo\\tppresentar\\jsonhelpersolicitudes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E785B01-2897-49C4-85D9-4C9913ACBE2F}|TPpresentar.csproj|solutionrelative:jsonhelpersolicitudes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E785B01-2897-49C4-85D9-4C9913ACBE2F}|TPpresentar.csproj|c:\\users\\fede\\desktop\\copiadeltrabajo\\uuultimo\\tppresentar\\clases\\datarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E785B01-2897-49C4-85D9-4C9913ACBE2F}|TPpresentar.csproj|solutionrelative:clases\\datarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E785B01-2897-49C4-85D9-4C9913ACBE2F}|TPpresentar.csproj|C:\\Users\\Fede\\Desktop\\copiadeltrabajo\\uuultimo\\TPpresentar\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7E785B01-2897-49C4-85D9-4C9913ACBE2F}|TPpresentar.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E785B01-2897-49C4-85D9-4C9913ACBE2F}|TPpresentar.csproj|c:\\users\\fede\\desktop\\copiadeltrabajo\\uuultimo\\tppresentar\\solicitudregistroform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E785B01-2897-49C4-85D9-4C9913ACBE2F}|TPpresentar.csproj|solutionrelative:solicitudregistroform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E785B01-2897-49C4-85D9-4C9913ACBE2F}|TPpresentar.csproj|c:\\users\\fede\\desktop\\copiadeltrabajo\\uuultimo\\tppresentar\\clases\\solicitudregistro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E785B01-2897-49C4-85D9-4C9913ACBE2F}|TPpresentar.csproj|solutionrelative:clases\\solicitudregistro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E785B01-2897-49C4-85D9-4C9913ACBE2F}|TPpresentar.csproj|C:\\Users\\Fede\\Desktop\\copiadeltrabajo\\uuultimo\\TPpresentar\\fichamedicaform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E785B01-2897-49C4-85D9-4C9913ACBE2F}|TPpresentar.csproj|solutionrelative:fichamedicaform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Cargar_Paciente.cs",
+              "DocumentMoniker": "C:\\Users\\Fede\\Desktop\\copiadeltrabajo\\uuultimo\\TPpresentar\\Cargar_Paciente.cs",
+              "RelativeDocumentMoniker": "Cargar_Paciente.cs",
+              "ToolTip": "C:\\Users\\Fede\\Desktop\\copiadeltrabajo\\uuultimo\\TPpresentar\\Cargar_Paciente.cs",
+              "RelativeToolTip": "Cargar_Paciente.cs",
+              "ViewState": "AgIAAP4AAAAAAAAAAAAAAPoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T23:08:54.296Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Cargar_Paciente.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Fede\\Desktop\\copiadeltrabajo\\uuultimo\\TPpresentar\\Cargar_Paciente.cs",
+              "RelativeDocumentMoniker": "Cargar_Paciente.cs",
+              "ToolTip": "C:\\Users\\Fede\\Desktop\\copiadeltrabajo\\uuultimo\\TPpresentar\\Cargar_Paciente.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Cargar_Paciente.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T23:08:50.607Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FichaMedicaForm.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Fede\\Desktop\\copiadeltrabajo\\uuultimo\\TPpresentar\\FichaMedicaForm.cs",
+              "RelativeDocumentMoniker": "FichaMedicaForm.cs",
+              "ToolTip": "C:\\Users\\Fede\\Desktop\\copiadeltrabajo\\uuultimo\\TPpresentar\\FichaMedicaForm.cs [Dise\u00F1o]",
+              "RelativeToolTip": "FichaMedicaForm.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T23:03:26.512Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SolicitudRegistroForm.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Fede\\Desktop\\copiadeltrabajo\\uuultimo\\TPpresentar\\SolicitudRegistroForm.cs",
+              "RelativeDocumentMoniker": "SolicitudRegistroForm.cs",
+              "ToolTip": "C:\\Users\\Fede\\Desktop\\copiadeltrabajo\\uuultimo\\TPpresentar\\SolicitudRegistroForm.cs [Dise\u00F1o]",
+              "RelativeToolTip": "SolicitudRegistroForm.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T22:29:39.245Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Turnos_Pacientes.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Fede\\Desktop\\copiadeltrabajo\\uuultimo\\TPpresentar\\Turnos_Pacientes.cs",
+              "RelativeDocumentMoniker": "Turnos_Pacientes.cs",
+              "ToolTip": "C:\\Users\\Fede\\Desktop\\copiadeltrabajo\\uuultimo\\TPpresentar\\Turnos_Pacientes.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Turnos_Pacientes.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T00:15:53.319Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Turnos_Pacientes.cs",
+              "DocumentMoniker": "C:\\Users\\Fede\\Desktop\\copiadeltrabajo\\uuultimo\\TPpresentar\\Turnos_Pacientes.cs",
+              "RelativeDocumentMoniker": "Turnos_Pacientes.cs",
+              "ToolTip": "C:\\Users\\Fede\\Desktop\\copiadeltrabajo\\uuultimo\\TPpresentar\\Turnos_Pacientes.cs",
+              "RelativeToolTip": "Turnos_Pacientes.cs",
+              "ViewState": "AgIAAPABAAAAAAAAAAAQwP4BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T21:10:05.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "JsonHelperSolicitudes.cs",
+              "DocumentMoniker": "C:\\Users\\Fede\\Desktop\\copiadeltrabajo\\uuultimo\\TPpresentar\\JsonHelperSolicitudes.cs",
+              "RelativeDocumentMoniker": "JsonHelperSolicitudes.cs",
+              "ToolTip": "C:\\Users\\Fede\\Desktop\\copiadeltrabajo\\uuultimo\\TPpresentar\\JsonHelperSolicitudes.cs",
+              "RelativeToolTip": "JsonHelperSolicitudes.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAABIAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T23:08:21.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DataRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Fede\\Desktop\\copiadeltrabajo\\uuultimo\\TPpresentar\\Clases\\DataRepository.cs",
+              "RelativeDocumentMoniker": "Clases\\DataRepository.cs",
+              "ToolTip": "C:\\Users\\Fede\\Desktop\\copiadeltrabajo\\uuultimo\\TPpresentar\\Clases\\DataRepository.cs",
+              "RelativeToolTip": "Clases\\DataRepository.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAB0AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T23:03:33.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Fede\\Desktop\\copiadeltrabajo\\uuultimo\\TPpresentar\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\Fede\\Desktop\\copiadeltrabajo\\uuultimo\\TPpresentar\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T22:27:12.504Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SolicitudRegistroForm.cs",
+              "DocumentMoniker": "C:\\Users\\Fede\\Desktop\\copiadeltrabajo\\uuultimo\\TPpresentar\\SolicitudRegistroForm.cs",
+              "RelativeDocumentMoniker": "SolicitudRegistroForm.cs",
+              "ToolTip": "C:\\Users\\Fede\\Desktop\\copiadeltrabajo\\uuultimo\\TPpresentar\\SolicitudRegistroForm.cs",
+              "RelativeToolTip": "SolicitudRegistroForm.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAcwFIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T22:54:58.901Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SolicitudRegistro.cs",
+              "DocumentMoniker": "C:\\Users\\Fede\\Desktop\\copiadeltrabajo\\uuultimo\\TPpresentar\\Clases\\SolicitudRegistro.cs",
+              "RelativeDocumentMoniker": "Clases\\SolicitudRegistro.cs",
+              "ToolTip": "C:\\Users\\Fede\\Desktop\\copiadeltrabajo\\uuultimo\\TPpresentar\\Clases\\SolicitudRegistro.cs",
+              "RelativeToolTip": "Clases\\SolicitudRegistro.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA3wAwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T23:01:17.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FichaMedicaForm.cs",
+              "DocumentMoniker": "C:\\Users\\Fede\\Desktop\\copiadeltrabajo\\uuultimo\\TPpresentar\\FichaMedicaForm.cs",
+              "RelativeDocumentMoniker": "FichaMedicaForm.cs",
+              "ToolTip": "C:\\Users\\Fede\\Desktop\\copiadeltrabajo\\uuultimo\\TPpresentar\\FichaMedicaForm.cs",
+              "RelativeToolTip": "FichaMedicaForm.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAQwBoAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T11:55:45.094Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
